@@ -1,0 +1,1 @@
+This Project is made with C# .NET Framework ( Windows Form Application ). This Project is divides in Two Section ONe is Student and other is Teacher.A teacher can Add ,Edit Quiz and Student Can attenpt Quiz and can view their result. In this project we store the data in Files.
